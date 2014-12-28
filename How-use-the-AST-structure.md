@@ -1,4 +1,4 @@
-Every Node in the abstract syntax tree (AST) is of type `ASTNode` and can be or an internal node of type `Node` or a leaf of type `Term`. The following example shows how to create an AST:
+Every Node in the abstract syntax tree (AST) is of type `ASTNode` and can be either an internal node of type `Node` or a leaf of type `Term`. The following example shows how to create an AST:
 ```
 Term num = new Term (3);
 

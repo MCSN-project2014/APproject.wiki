@@ -1,4 +1,4 @@
-Every Node in the AST are of type `ASTNode`, and they can be or a internal node of type `Node` or a leaf of type `Term`. A simply example how create an AST:
+Every Node in the abstract syntax tree (AST) is of type `ASTNode` and can be or an internal node of type `Node` or a leaf of type `Term`. The following example shows how to create an AST:
 ```
 Term num = new Term (3);
 
@@ -11,7 +11,7 @@ plus.addChildren (num1);
 plus.addChildren (termA);
 ```
 
-To cross the AST structure we can use the property `List<ASTNode> children{get;}`, that get the List<ASTNode> of the children. To check if a Node is a leaf can use the method `bool isTerminal()` and to get the value use the property `object value{get;}` or the method `string ToString()` to get the corresponding string. Below a simple method to print the AST:
+To cross the AST structure the property `List<ASTNode> children{get;}` can be used, by getting the List<ASTNode> of the children. To check whether a Node is a leaf, one can use the method `bool isTerminal()`, analogously to get the value the property `object value{get;}` or the method `string ToString()` are available. Below a simple method which prints the AST is listed:
 ```
 public static void printAST (ASTNode node){
     if (node != null){

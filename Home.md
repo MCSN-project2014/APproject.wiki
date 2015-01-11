@@ -9,14 +9,16 @@ parallel execution support and higher order functions.
 
 #User Manual:
 ## Syntax of funW@P programming language
-## Use the compiler funwapc.exe
-The compiler funwapc.exe translates a funW@P program (.fun extension) into Fsharp (.fs) code.
 
 
+# How to 
 
-## Use the interpreter funwapi.exe
+* [How to use the compiler](https://github.com/MCSN-project2014/APproject/wiki/How-to-use-the-Compiler)
 
-## Use the server funwaps.exe of
+
+## how to use the interpreter funwapi
+
+## how to run the server funwaps
 
 
 ##Same development reference:

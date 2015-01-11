@@ -8,7 +8,7 @@ parallel execution support and higher order functions.
 
 
 #User Manual:
-## Syntax of funW@P programming language
+* [syntax of funW@P](https://github.com/MCSN-project2014/APproject/wiki/Syntax-of-FunW@P)
 
 
 # How to 
@@ -17,7 +17,7 @@ parallel execution support and higher order functions.
 
 * [How to use the interpreter] (https://github.com/MCSN-project2014/APproject/wiki/How-to-use-the-interpreter)
 
-## how to run the server funwaps
+* [How to run the server ] ()
 
 
 ##Same development reference:

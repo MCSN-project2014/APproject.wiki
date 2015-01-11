@@ -15,8 +15,7 @@ parallel execution support and higher order functions.
 
 * [How to use the compiler](https://github.com/MCSN-project2014/APproject/wiki/How-to-use-the-Compiler)
 
-
-## how to use the interpreter funwapi
+* [How to use the interpreter] (https://github.com/MCSN-project2014/APproject/wiki/How-to-use-the-interpreter)
 
 ## how to run the server funwaps
 

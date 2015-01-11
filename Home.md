@@ -17,7 +17,7 @@ parallel execution support and higher order functions.
 
 * [How to use the interpreter] (https://github.com/MCSN-project2014/APproject/wiki/How-to-use-the-interpreter)
 
-* [How to run the server ] ()
+* [How to run the server ] (https://github.com/MCSN-project2014/APproject/wiki/How-to-run-the-server)
 
 
 ##Same development reference:

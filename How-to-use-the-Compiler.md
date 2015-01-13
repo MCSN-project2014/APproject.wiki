@@ -2,7 +2,7 @@ This step-by-step guide shows how to use the funW@P-to-F# translator **funwapc**
 
 * download the latest release [latest release](https://github.com/MCSN-project2014/APproject/releases) of funW@P and unzip the folder where you can find it
 
-* within that folder (cd command) run the __.\funwapc.exe__, the console will display the options for the translator
+* within that folder (cd command) run the __.\funwapc.exe__, the console will display the options for the compiler
 
 * type in the path of the source program to be compiled followed by the desired options. ```example  .\funwapc.exe  sourceprogram.fun -o outputfile ```
 

@@ -9,7 +9,7 @@ parallel execution support and higher order functions.
 
 #User Manual:
 * [syntax of funW@P](https://github.com/MCSN-project2014/APproject/wiki/Syntax-of-FunW@P)
-* [Hello world in funW@P] ( https://github.com/MCSN-project2014/APproject/wiki/Hello-word-in-FunW@P)
+* ['Hello World!' in funW@P] ( https://github.com/MCSN-project2014/APproject/wiki/'Hello-World!'-in-funW@P)
 
 
 # How to 
@@ -23,4 +23,3 @@ parallel execution support and higher order functions.
 
 ##Same development reference:
 * [How use the AST](https://github.com/MCSN-project2014/APproject/wiki/How-use-the-AST-structure)
-

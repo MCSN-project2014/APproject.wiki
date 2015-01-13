@@ -1,16 +1,15 @@
-This guide shows how to use the compiler "funwapc".
-The compler tranlsate a funW@P program (.fun) into a fsharp program (.fs).
+This step-by-step guide shows how to use the funW@P-to-F# translator **funwapc**, which compiles a funW@P program (.fun) into an F# program (.fs). Simply follow the instructions below:
 
-* download the latest release [latest release](https://github.com/MCSN-project2014/APproject/releases) of funW@P and unzip the folder where do you want.
+* download the latest release [latest release](https://github.com/MCSN-project2014/APproject/releases) of funW@P and unzip the folder where you can find it
 
-* with cd command enter in the folder of the funW@P release. Run the ```.\funwapc.exe``` , it displays the command options of the compiler. 
+* within that folder (cd command) run the __.\funwapc.exe__, the console will display the options for the translator
 
-* Insert the name(if is in the current dicrectory) or the path of the source program to be compiled plus the options . ```example  .\funwapc.exe  sourceprogram.fun -o outputfile ```
+* type in the path of the source program to be compiled followed by the desired options. ```example  .\funwapc.exe  sourceprogram.fun -o outputfile ```
 
-If you want run the generated file:
+In order to run the F# file, this what one has to do:
 
-* open the generated output file (.fs) in a new f# project ( with visual studio or mono-develop).
+* open the output file (.fs) in a new F# project (both visual studio or mono-develop do the job)
 
-* add the references to the funwaputility library. Add References(aggiungi riferimento) -> browse (sfoglia) and choose the __funwaputility.dll__  present in /bin in the funW@P release folder.
+* add the **funwaputility **library to the solution references. Add References -> Browse (sfoglia) -> select the __funwaputility.dll__  stored in /bin, inside the funW@P release folder
 
-* run the project.
+* run the F# project.

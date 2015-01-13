@@ -10,6 +10,6 @@ In order to run the F# file, this what one has to do:
 
 * open the output file (.fs) in a new F# project (both visual studio or mono-develop do the job)
 
-* add the **funwaputility **library to the solution references. Add References -> Browse (sfoglia) -> select the __funwaputility.dll__  stored in /bin, inside the funW@P release folder
+* add the **funwaputility** library to the solution references. Add References -> Browse (sfoglia) -> select the __funwaputility.dll__  stored in /bin, inside the funW@P release folder
 
 * run the F# project.

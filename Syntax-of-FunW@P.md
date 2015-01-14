@@ -49,7 +49,6 @@ fun main(){
  var f fun = test();
  var read int = readln();
  println(f(read));
- println(f(2));
 }
 ```
 

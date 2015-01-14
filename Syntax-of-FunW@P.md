@@ -1,5 +1,8 @@
 # Syntax of funW@P
 ====================
+funW@P support general mathematical and logical (boolean) operations.
+The language has native support for higher order functions and parallel
+programming.
 
 ##Keywords
 
